@@ -107,7 +107,6 @@ USE_I18N = True
 USE_TZ = True
 
 STATIC_URL = '/static/'
-#STATIC_ROOT = '/app/backend_static'
 STATIC_ROOT = '/backend_static/static'
 
 MEDIA_URL = '/media/'
